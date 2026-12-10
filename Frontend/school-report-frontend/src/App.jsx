@@ -10,7 +10,7 @@ import TeacherDashboard from "./pages/TeacherDashboard";
 
 import { useAuth } from "./context/AuthContext";
 
-const API_URL = "http://localhost:3000";
+import API_URL from "../config/api";
 
 function App() {
   const { user, setUser, checkingAuth } = useAuth();

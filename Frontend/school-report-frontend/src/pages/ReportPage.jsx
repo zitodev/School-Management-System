@@ -1,5 +1,6 @@
 import { useState } from "react";
 import axios from "axios";
+import API_URL from "../config/api";
 
 import ReportSearch from "../components/ReportSearch";
 import ReportCard from "../components/ReportCard";
@@ -21,7 +22,7 @@ function App() {
       setReport(null);
 
       const response = await axios.get(
-        `http://localhost:3000/api/reports/${encodeURIComponent(studentId)}`,
+        `${API_URL}/api/reports/${encodeURIComponent(studentId)}`,
         {
           params: {
             academicYear,

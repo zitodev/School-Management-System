@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import axios from "axios";
 import "../App.css";
 import { useAuth } from "../context/AuthContext";
-const API_URL = "http://localhost:3000";
+import API_URL from "../config/api";
 
 function TeacherDashboard({ onLogout }) {
   const { user } = useAuth();

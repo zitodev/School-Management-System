@@ -1,6 +1,7 @@
 import { useState } from "react";
 import axios from "axios";
 import "../App.css";
+import API_URL from "../config/api";
 
 function Login({ onLoginSuccess, onApplyClick, onBackToHome }) {
   const [loginId, setLoginId] = useState("");
@@ -17,7 +18,7 @@ function Login({ onLoginSuccess, onApplyClick, onBackToHome }) {
       setError("");
 
       const response = await axios.post(
-        "http://localhost:3000/api/auth/login-user",
+        `${API_URL}/api/auth/login-user`,
         { loginId, password },
         { withCredentials: true },
       );

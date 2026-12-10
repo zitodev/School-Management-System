@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import axios from "axios";
 import "../App.css";
 
-const API_URL = "http://localhost:3000";
+import API_URL from "../config/api";
 
 function AdmissionApplication({ onBackToLogin, onBackToHome }) {
   const [formData, setFormData] = useState({
